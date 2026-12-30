@@ -19,9 +19,10 @@
 <!-- Header: sticky so the links are always reachable -->
 <header class="sticky top-0 z-50 flex flex-row items-center justify-between bg-brand-green p-2 md:px-12 md:py-3">
     <a href="#top"><img class="h-10 md:h-12" src="Gajok_logo.svg" alt="Gajok Investments logo" /></a>
-    <nav class="flex flex-row gap-5 p-2 text-base">
+    <nav class="flex flex-row gap-2 p-2 text-sm md:text-base">
         <a class="underline-offset-4 hover:underline" href="#products">Our Products</a>
         <a class="underline-offset-4 hover:underline" href="#about">About us</a>
+        <a class="underline-offset-4 hover:underline" href="#find-us">Find Us</a>
     </nav>
 </header>
 
@@ -58,20 +59,75 @@
 
 <!-- About: image left, text right on desktop -->
 <section id="about" class="flex scroll-mt-16 flex-col items-center gap-5 bg-brand-light-green p-5 md:scroll-mt-20 md:px-12 md:py-12">
-    <h2 class="text-center text-2xl md:text-4xl">About Us</h2>
-    <div class="flex w-full max-w-3xl flex-col gap-4 md:max-w-5xl md:flex-row md:items-center md:gap-10">
-        <img class="h-64 w-full rounded-3xl object-cover object-center md:h-96 md:w-1/2"
-             src="cow_image.jpg" alt="Friesian cow feeding at Gajok Investments farm" />
-        <div class="flex flex-col gap-4 md:w-1/2">
-            <p class="text-base leading-relaxed md:text-lg">
-                Gajok Investments Uganda Ltd is a farm in Iganga rearing Friesian dairy cattle, goats and poultry.
-            </p>
-            <p class="text-base leading-relaxed md:text-lg">
-                We supply fresh milk and quality chicken, and we guide people starting small farms.
-                Visit us daily from 7 AM to 6 PM on Nampirika Road.
-            </p>
-        </div>
+  <h2 class="text-center text-2xl md:text-4xl">About Us</h2>
+
+  <!-- Intro -->
+  <div class="flex w-full max-w-3xl flex-col gap-4 md:max-w-5xl md:flex-row md:items-center md:gap-10">
+    <img class="h-64 w-full rounded-3xl object-cover object-center md:h-96 md:w-1/2"
+         src="cow_image.jpg" alt="Friesian dairy cows feeding at Gajok Investments farm" />
+    <div class="flex flex-col gap-4 md:w-1/2">
+      <p class="text-base leading-relaxed md:text-lg">
+        Gajok Investments Uganda Ltd is a farm in Buwongo village, Kigulu Subcounty, Iganga District,
+        rearing Friesian dairy cattle, goats and poultry.
+      </p>
+      <p class="text-base leading-relaxed md:text-lg">
+        We supply fresh milk and quality chicken, and we guide people starting small farms.
+      </p>
     </div>
+  </div>
+
+  <!-- How we feed our cows -->
+  <div class="flex w-full max-w-3xl flex-col gap-6 md:max-w-5xl">
+    <div class="flex flex-col gap-2">
+      <h3 class="text-xl md:text-3xl">Well-fed cows, fresh milk</h3>
+      <p class="text-base leading-relaxed md:text-lg">
+        Our dairy cows are fed on fodder grown on our own land. We cut it fresh, chop it, and bring it
+        to the feeding troughs in a roofed shed, where the cows feed together every day.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+      <figure class="flex flex-col gap-2">
+        <img class="aspect-[4/3] w-full rounded-3xl object-cover" loading="lazy"
+             src="fodder-field.jpg" alt="Green fodder grass growing on the farm" />
+        <figcaption class="text-base"><strong>Grown on our land.</strong> Fodder grass planted and managed on the farm.</figcaption>
+      </figure>
+      <figure class="flex flex-col gap-2">
+        <img class="aspect-[4/3] w-full rounded-3xl object-cover object-[50%_70%]" loading="lazy"
+             src="harvesting-fodder.jpg" alt="Workers loading freshly cut fodder onto a truck" />
+        <figcaption class="text-base"><strong>Cut fresh.</strong> Harvested and carried to the cows.</figcaption>
+      </figure>
+      <figure class="flex flex-col gap-2">
+        <img class="aspect-[4/3] w-full rounded-3xl object-cover" loading="lazy"
+             src="trough-feeding.jpg" alt="Cows eating chopped fodder from a trough" />
+        <figcaption class="text-base"><strong>Fed every day.</strong> Chopped fodder served in clean troughs under shelter.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="find-us" class="scroll-mt-16 bg-brand-green p-5 gap-5 md:scroll-mt-20 md:px-12 md:py-12">
+  <div class="mx-auto flex w-full max-w-5xl flex-col gap-6 md:flex-row md:items-center md:gap-10">
+    <div class="flex flex-col items-start gap-3 md:w-1/2">
+      <h2 class="text-2xl md:text-4xl">Find Us</h2>
+      <p class="text-base leading-relaxed md:text-lg">
+        Buwongo Village, Kigulu Subcounty,<br />Iganga District, Uganda
+      </p>
+      <p class="text-base md:text-lg">Open every day, 7 AM to 6 PM</p>
+      <div class="flex flex-row flex-wrap gap-3">
+        <a href="https://maps.app.goo.gl/ScJk9js4U2YoaBLB9" target="_blank" rel="noopener"
+           class="rounded-lg bg-brand-dark-green px-4 py-2 text-base transition hover:brightness-110">Get Directions</a>
+        <a href="tel:+256778254805"
+           class="rounded-lg bg-brand-light-green px-4 py-2 text-base transition hover:brightness-95">Call 0778254805</a>
+      </div>
+    </div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d40537.746401074546!2d33.453041074013264!3d0.5919787029381034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177eed0018b7d55f%3A0xb01ac1379f6d1d5c!2sGAJOK%20INVESTMENTS%20UGANDA%20LTD!5e0!3m2!1sen!2sug!4v1798634912201!5m2!1sen!2sug" 
+    width="600" 
+    height="450" 
+    style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    title="Map showing Gajok Investments Uganda Ltd">
+    </iframe>
+  </div>
 </section>
 
 <!-- Footer: three columns on desktop (logo | links | contact) -->
@@ -87,6 +143,8 @@
             <img class="h-4 w-4" src="phone.png" alt="" />
             <span>+256 778 254 805</span>
         </a>
+        <p>Buwongo Village, Kigulu Subcounty, Iganga District</p>
+        <a class="underline-offset-4 hover:underline" href="https://maps.app.goo.gl/ScJk9js4U2YoaBLB9" target="_blank" rel="noopener">Get directions</a>
     </div>
 </footer>
 
