@@ -11,3 +11,40 @@
   --font-body: "Nunito", ui-sans-serif, system-ui, sans-serif;
   --font-heading: "Nunito", ui-sans-serif, system-ui, sans-serif;
 }
+
+.phone-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.phone-menu-toggle img { width: 28px; height: 28px; object-fit: contain; }
+.phone-menu-toggle:focus-visible, #main-navigation a:focus-visible {
+  outline: 2px solid #31571b;
+  outline-offset: 3px;
+}
+@media (max-width: 767px) {
+  .phone-menu-toggle { display: inline-flex; }
+  #main-navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 16px;
+    background: #E4F7D2;
+    border-top: 1px solid #c5ddaf;
+    box-shadow: 0 8px 12px rgb(0 0 0 / 0.12);
+  }
+  #main-navigation.is-open { display: flex; }
+  #main-navigation a { display: block; padding: 12px; border-radius: 6px; }
+  #main-navigation a:hover { background: #F5FBEF; }
+}
