@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gajok Investments Uganda Ltd | Fresh milk and chicken in Iganga</title>
+  <meta name="description" content="Order our products fresh from the farm." />
+  <meta property="og:title" content="Gajok Investments Uganda Ltd | Order from home" />
+  <meta property="og:description" content="Order our products fresh from the farm." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./output.css" />
+</head>
+<body id="top" class="flex flex-col font-body">
+
+<!-- Header: sticky so the links are always reachable -->
+<header class="sticky top-0 z-50 flex flex-row items-center justify-between bg-brand-green p-2 md:px-12 md:py-3">
+    <a href="#top"><img class="h-10 md:h-12" src="Gajok_logo.svg" alt="Gajok Investments logo" /></a>
+    <nav class="flex flex-row gap-5 p-2 text-base">
+        <a class="underline-offset-4 hover:underline" href="#products">Our Products</a>
+        <a class="underline-offset-4 hover:underline" href="#about">About us</a>
+    </nav>
+</header>
+
+<!-- Hero: text and call button on the left, photo on the right -->
+<section class="flex flex-row items-center justify-start bg-[url(./hero_section_image.png)] bg-cover bg-center bg-no-repeat p-5 text-left md:min-h-[520px] md:px-12 md:py-16">
+    <div class="flex w-3/5 flex-col items-start gap-5 md:w-2/5">
+        <h1 class="text-3xl md:text-5xl">From Our Farm to Your Family's Table.</h1>
+        <p class="text-lg md:text-xl">Pure, fresh milk and farm eggs from healthy, well-cared-for animals. No middlemen, just honest quality.</p>
+        <a href="tel:+256778254805" class="rounded-lg bg-brand-dark-green px-4 py-2 text-base transition hover:brightness-110 active:scale-95 shrink">Call Us Now: 0778254805</a>
+    </div>
+</section>
+
+<!-- Products: stacked on phones, a row from 768px up -->
+<section id="products" class="flex scroll-mt-16 flex-col justify-center gap-10 bg-brand-green py-6 md:scroll-mt-20 md:py-12">
+    <h2 class="text-center text-2xl md:text-4xl">Our Products</h2>
+
+    <div class="mx-auto flex w-2/3 flex-col overflow-hidden rounded-3xl bg-brand-light-green shadow-xl md:h-72 md:w-4/5 md:max-w-4xl md:flex-row">
+        <img class="w-full object-cover md:h-full md:w-2/5 md:shrink-0" src="cows.jpeg" alt="Cows on the farm" />
+        <div class="flex flex-col items-start gap-3 p-6 text-left md:flex-1 md:justify-center md:p-10">
+            <h3 class="text-2xl md:text-3xl">Fresh Milk from Our Cows</h3>
+            <p class="text-base">Straight from our herd. Rich, creamy delivered to your door.</p>
+        </div>
+    </div>
+
+    <!-- md:flex-row-reverse puts the image on the right; change to md:flex-row to keep it on the left -->
+    <div class="mx-auto flex w-2/3 flex-col overflow-hidden rounded-3xl bg-brand-light-green shadow-xl md:h-72 md:w-4/5 md:max-w-4xl md:flex-row-reverse">
+        <img class="w-full object-cover md:h-full md:w-2/5 md:shrink-0" src="eggs.jpeg" alt="Tray of fresh farm eggs" />
+        <div class="flex flex-col items-start gap-3 p-6 text-left md:flex-1 md:justify-center md:p-10">
+            <h3 class="text-2xl md:text-3xl">Farm Fresh Eggs</h3>
+            <p class="text-base">From healthy, well-fed hens and collected, sorted and stored hygienically.</p>
+        </div>
+    </div>
+</section>
+
+<!-- About: image left, text right on desktop -->
+<section id="about" class="flex scroll-mt-16 flex-col items-center gap-5 bg-brand-light-green p-5 md:scroll-mt-20 md:px-12 md:py-12">
+    <h2 class="text-center text-2xl md:text-4xl">About Us</h2>
+    <div class="flex w-full max-w-3xl flex-col gap-4 md:max-w-5xl md:flex-row md:items-center md:gap-10">
+        <img class="h-64 w-full rounded-3xl object-cover object-center md:h-96 md:w-1/2"
+             src="cow_image.jpg" alt="Friesian cow feeding at Gajok Investments farm" />
+        <div class="flex flex-col gap-4 md:w-1/2">
+            <p class="text-base leading-relaxed md:text-lg">
+                Gajok Investments Uganda Ltd is a farm in Iganga rearing Friesian dairy cattle, goats and poultry.
+            </p>
+            <p class="text-base leading-relaxed md:text-lg">
+                We supply fresh milk and quality chicken, and we guide people starting small farms.
+                Visit us daily from 7 AM to 6 PM on Nampirika Road.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer: three columns on desktop (logo | links | contact) -->
+<footer class="grid grid-cols-1 items-start gap-10 p-5 md:grid-cols-3 md:px-12 md:py-10">
+    <a href="#top" class="justify-self-start"><img class="h-10 md:h-12" src="Gajok_logo.svg" alt="Gajok Investments logo" /></a>
+    <nav class="flex flex-col gap-3 md:justify-self-center">
+        <a class="underline-offset-4 hover:underline" href="#products">Our Products</a>
+        <a class="underline-offset-4 hover:underline" href="#about">About us</a>
+    </nav>
+    <div class="flex flex-col gap-1 md:justify-self-end">
+        <p>Contact Us</p>
+        <a href="tel:+256778254805" class="flex flex-row items-center gap-2">
+            <img class="h-4 w-4" src="phone.png" alt="" />
+            <span>+256 778 254 805</span>
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>

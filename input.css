@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@source "./index.html";
+
+@theme {
+  /* Colours */
+  --color-brand-dark-green: #64A038;
+  --color-brand-green: #E4F7D2;
+  --color-brand-light-green:#F5FBEF;
+
+  /* Fonts */
+  --font-body: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
